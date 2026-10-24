@@ -1,0 +1,10 @@
+__pycache__/
+# 代替フォントは tools/fetch_fonts.py で再取得できる
+fonts/*.ttf
+# 案件の元データ・作業・出力（大容量のためOneDriveで保管し、Gitには入れない）
+jobs/**/*.ai
+jobs/**/*.pdf
+jobs/**/*.png
+jobs/**/*.jpg
+jobs/**/*.jpeg
+jobs/**/*.json
